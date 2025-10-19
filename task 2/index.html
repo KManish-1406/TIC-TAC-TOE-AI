@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tic-Tac-Toe AI (Minimax + α-β)</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="wrap">
+    <header class="topbar">
+      <h1>Task 2 — Tic-Tac-Toe AI</h1>
+      <div class="controls">
+        <label class="control">
+          You:
+          <select id="markSelect">
+            <option value="X">X (goes first)</option>
+            <option value="O">O</option>
+          </select>
+        </label>
+        <label class="control">
+          Difficulty:
+          <select id="levelSelect">
+            <option value="unbeatable">Unbeatable (Minimax)</option>
+            <option value="medium">Medium</option>
+            <option value="easy">Easy</option>
+          </select>
+        </label>
+        <button id="resetBtn">Reset</button>
+      </div>
+    </header>
+
+    <section class="status-row">
+      <div id="status" class="status">Choose a cell to begin.</div>
+    </section>
+
+    <section id="board" class="board" role="grid" aria-label="Tic Tac Toe Board">
+      <!-- 9 clickable cells -->
+      <button class="cell" data-i="0" aria-label="cell 1" role="gridcell"></button>
+      <button class="cell" data-i="1" aria-label="cell 2" role="gridcell"></button>
+      <button class="cell" data-i="2" aria-label="cell 3" role="gridcell"></button>
+      <button class="cell" data-i="3" aria-label="cell 4" role="gridcell"></button>
+      <button class="cell" data-i="4" aria-label="cell 5" role="gridcell"></button>
+      <button class="cell" data-i="5" aria-label="cell 6" role="gridcell"></button>
+      <button class="cell" data-i="6" aria-label="cell 7" role="gridcell"></button>
+      <button class="cell" data-i="7" aria-label="cell 8" role="gridcell"></button>
+      <button class="cell" data-i="8" aria-label="cell 9" role="gridcell"></button>
+    </section>
+
+    <footer class="hint">
+      Unbeatable mode uses <b>Minimax + Alpha-Beta Pruning</b>. Medium = smart+random, Easy = random.
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
